@@ -1,0 +1,7 @@
+# Small shell for fast tests and debugging: 12 planes x 12 satellites = 144.
+name: tiny
+altitude_km: 1000
+inclination_deg: 53.0
+num_planes: 12
+sats_per_plane: 12
+phasing: 1

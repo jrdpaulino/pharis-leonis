@@ -1,0 +1,8 @@
+# Starlink-like shell 1 (Walker delta), as used in the Hypatia paper.
+# 72 planes x 22 satellites = 1,584 satellites.
+name: starlink_shell1
+altitude_km: 550
+inclination_deg: 53.0
+num_planes: 72
+sats_per_plane: 22
+phasing: 1          # Walker F parameter

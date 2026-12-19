@@ -1,0 +1,9 @@
+# Default simulation parameters. Experiments load this and override per run.
+step_s: 1.0                 # timestep
+chunk_s: 3600.0             # time chunk streamed through the pipeline (fits 6 GB at full scale)
+topology: plus_grid         # plus_grid | three_laser
+max_isl_range_km: 5000.0    # laser range cap (open question in the outline)
+grazing_alt_km: 80.0        # ISL line of sight must stay above this altitude
+min_elevation_deg: 25.0     # ground-to-satellite link minimum elevation
+fiber_stretch: 1.0          # route stretch over great-circle for the fiber baseline
+backend: numpy              # numpy | cuda (cuda arrives in M2-M4)

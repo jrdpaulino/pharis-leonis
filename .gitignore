@@ -1,0 +1,55 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+build/
+dist/
+
+# Large / generated data
+data/tles/*.txt
+results/*
+!results/.gitkeep
+*.parquet
+*.npz
+
+# Environments, caches, coverage
+env/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# CUDA / native build artifacts
+*.ptx
+*.cubin
+*.fatbin
+*.cu.cpp
+*.o
+*.obj
+*.so
+*.dll
+*.pyd
+*.lib
+*.exp
+*.pdb
+
+# Large array outputs
+*.npy
+*.h5
+*.hdf5
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

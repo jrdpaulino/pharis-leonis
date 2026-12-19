@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phari-leo"
+version = "0.1.0"
+description = "GPU-accelerated LEO mega-constellation network simulator (CUDA) with a NumPy reference implementation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "pyyaml>=6.0",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+# Real TLE propagation (CPU reference / oracle for the GPU SGP4 kernel)
+tle = ["sgp4>=2.23"]
+# GPU backend. Pick the wheel matching your CUDA toolkit, e.g. cupy-cuda12x.
+gpu = ["cupy-cuda12x>=13"]
+dev = ["pytest>=8", "networkx>=3.2", "sgp4>=2.23"]
+
+[tool.setuptools.packages.find]
+include = ["leosim*"]
+
+[tool.setuptools.package-data]
+"leosim.kernels" = ["*.cu"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
