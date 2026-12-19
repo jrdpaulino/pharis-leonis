@@ -1,5 +1,7 @@
 # Phari LEO
 
+Low Earth Orbit satellite constellation simulator and tracker.
+
 A GPU-accelerated simulator for LEO mega-constellation networks: satellite
 positions, inter-satellite links (ISLs), ground links and shortest-path routes,
 computed over time at 1-second resolution for ~10k satellites on a consumer
